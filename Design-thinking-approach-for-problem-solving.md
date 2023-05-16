@@ -1,4 +1,6 @@
 Design thinking is a non-linear, iterative process used among teams to understand users, challenge assumptions, redefine problems, and to create innovative prototypes and tests. Briefly, it is a methodology or a solution-based approach that can be used to solve problems.
+![image](https://github.com/vishnudasTW/Design-thinking-approach/assets/92569350/d231ee3c-37aa-402c-9da4-9f785d15c5c2)
+
 
 Let’s check what are the five stages in design thinking.
 
